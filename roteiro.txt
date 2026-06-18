@@ -1,1 +1,2 @@
 #Cronograma da Atividade Colaborativa
+Fase 1: Configuração do ambiente e validação de comandos.
