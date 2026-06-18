@@ -1,2 +1,3 @@
 #Cronograma da Atividade Colaborativa
 Fase 1: Configuração do ambiente e validação de comandos.
+Fase 2: Integração de código concluída com sucesso pelo aluno.
